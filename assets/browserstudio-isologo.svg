@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" fill="none">
+  <defs>
+    <linearGradient id="bsGradIso" x1="160" y1="60" x2="480" y2="280" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#34D399"/>
+      <stop offset="50%" stop-color="#22D3EE"/>
+      <stop offset="100%" stop-color="#06B6D4"/>
+    </linearGradient>
+    <linearGradient id="bsTextGrad" x1="90" y1="0" x2="345" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#34D399"/>
+      <stop offset="100%" stop-color="#06B6D4"/>
+    </linearGradient>
+  </defs>
+  <!-- Browser Window -->
+  <path d="M236 168H220C214.477 168 210 163.523 210 158V54C210 48.4772 214.477 44 220 44H390C395.523 44 400 48.4772 400 54V92" stroke="url(#bsGradIso)" stroke-width="6" stroke-linecap="round"/>
+  <line x1="210" y1="74" x2="400" y2="74" stroke="url(#bsGradIso)" stroke-width="5"/>
+  <circle cx="228" cy="59" r="3.5" fill="#34D399"/>
+  <circle cx="241" cy="59" r="3.5" fill="#22D3EE"/>
+  <circle cx="254" cy="59" r="3.5" fill="#06B6D4"/>
+  <!-- Controller Cable -->
+  <path d="M335 74C335 92 312 90 312 108" stroke="url(#bsGradIso)" stroke-width="5.5" stroke-linecap="round"/>
+  <!-- Gamepad Outline -->
+  <path d="M276 112H346C364 112 378 126 381 144L384 162C386 173 377 182 366 182C359 182 353 178 349 172L343 163H279L273 172C269 178 263 182 256 182C245 182 236 173 238 162L241 144C244 126 258 112 276 112Z" stroke="url(#bsGradIso)" stroke-width="6" stroke-linejoin="round"/>
+  <!-- D-Pad -->
+  <path d="M274 127V149M263 138H285" stroke="#34D399" stroke-width="5.5" stroke-linecap="round"/>
+  <!-- Action Buttons -->
+  <circle cx="348" cy="130" r="3.8" fill="#22D3EE"/>
+  <circle cx="358" cy="139" r="3.8" fill="#06B6D4"/>
+  <circle cx="338" cy="139" r="3.8" fill="#34D399"/>
+  <circle cx="348" cy="148" r="3.8" fill="#22D3EE"/>
+  <!-- Pixel Sparkles -->
+  <rect x="394" y="102" width="11" height="11" fill="#06B6D4"/>
+  <rect x="408" y="116" width="11" height="11" fill="#22D3EE"/>
+  <rect x="390" y="124" width="11" height="11" fill="#34D399"/>
+  <rect x="415" y="138" width="9" height="9" fill="#06B6D4"/>
+  <rect x="398" y="160" width="10" height="10" fill="#34D399"/>
+  <rect x="386" y="172" width="10" height="10" fill="#22D3EE"/>
+  <!-- Brand Typography -->
+  <text x="92" y="258" font-family="Inter, -apple-system, BlinkMacSystemFont, sans-serif" font-weight="800" font-size="60" letter-spacing="-1.8">
+    <tspan fill="url(#bsTextGrad)">Browser</tspan><tspan fill="#F3F4F6" font-weight="600">Studio</tspan>
+  </text>
+  <!-- Top Right Wordmark Pixels -->
+  <rect x="530" y="206" width="10" height="10" fill="#34D399"/>
+  <rect x="543" y="196" width="7" height="7" fill="#06B6D4"/>
+  <rect x="544" y="218" width="9" height="9" fill="#A855F7"/>
+  <!-- Subtitle EST. 2026 -->
+  <text x="526" y="294" text-anchor="end" font-family="JetBrains Mono, monospace" font-weight="500" font-size="16" letter-spacing="3.5" fill="#9CA3AF">EST. 2026</text>
+</svg>

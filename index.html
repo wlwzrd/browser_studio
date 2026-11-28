@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>BrowserStudio — Juegos multijugador instantáneos en el navegador</title>
+  <meta name="description" content="Somos un grupo de amigos ex-gamers desde 2007 creando videojuegos multijugador y arcade para jugar directamente en tu navegador sin descargas. Est. 2026." />
+
+  <!-- Open Graph / Social -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="BrowserStudio — Est. 2026" />
+  <meta property="og:description" content="Gamers. 2007 → Producers. 2026. Videojuegos web multijugador sin descargas ni registros." />
+  <meta property="og:image" content="assets/browserstudio-isologo.svg" />
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;600;700&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- 1. NAVBAR -->
+  <header class="navbar">
+    <div class="container navbar-inner">
+      <a href="#" class="nav-brand" aria-label="BrowserStudio Inicio">
+        <img src="assets/browserstudio-wordmark.svg" alt="BrowserStudio Est. 2026" />
+      </a>
+      <nav class="nav-links">
+        <a href="#juegos">Juegos</a>
+        <a href="#estudio">El Estudio</a>
+        <a href="#arquitectura">Tecnología</a>
+        <a href="https://playfragstrike.com/" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">
+          Jugar FragStrike ↗
+        </a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- 2. HERO SECTION -->
+  <main>
+    <section class="hero">
+      <div class="hero-glow"></div>
+      <div class="container hero-grid">
+        <div>
+          <img src="assets/browserstudio-isologo.svg" alt="BrowserStudio Isologotipo Est. 2026" class="hero-isologo" />
+          <div class="badge-pill font-mono">
+            <span class="pulse-dot"></span>
+            Primer Título Live · FragStrike
+          </div>
+          <h1>De las partidas del 2007 a <span class="grad-text">tu navegador</span> en 2026.</h1>
+          <p class="hero-sub">
+            Creamos videojuegos multijugador y arcade instantáneos. Sin instaladores pesados, sin cuentas obligatorias: abre una pestaña y entra directo a la partida.
+          </p>
+          <div class="hero-actions">
+            <a href="https://playfragstrike.com/" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
+              Jugar FragStrike Ahora ↗
+            </a>
+            <a href="#juegos" class="btn btn-secondary">
+              Ver Catálogo
+            </a>
+          </div>
+        </div>
+
+        <!-- Featured Game Window -->
+        <div class="browser-window">
+          <div class="browser-bar">
+            <div class="browser-dots">
+              <span></span><span></span><span></span>
+            </div>
+            <div class="browser-url font-mono">
+              <span>https://</span><strong>playfragstrike.com</strong>
+            </div>
+            <span class="font-mono" style="font-size: 0.7rem; color: #34D399;">LIVE</span>
+          </div>
+          <div class="showcase-body">
+            <div class="showcase-header">
+              <div>
+                <span class="font-mono" style="font-size: 0.72rem; color: #06B6D4; text-transform: uppercase; letter-spacing: 0.08em;">Título Destacado</span>
+                <h2 class="showcase-title">FragStrike</h2>
+              </div>
+              <span class="showcase-tag font-mono">PC &amp; MÓVIL</span>
+            </div>
+            <p class="showcase-desc">
+              Shooter multijugador en la Roma antigua con gladiadores, caballeros y esqueletos. Salas públicas siempre activas o partidas privadas con código de 4 letras.
+            </p>
+            <div class="feature-pills">
+              <div class="feature-pill">
+                <span class="val font-mono">6 Modos</span>
+                <span class="lbl">Bomba, Bandera, FFA</span>
+              </div>
+              <div class="feature-pill">
+                <span class="val font-mono">6 Mapas</span>
+                <span class="lbl">Coliseo, Foro, Ludus</span>
+              </div>
+              <div class="feature-pill">
+                <span class="val font-mono">13 Héroes</span>
+                <span class="lbl">Cross-play hasta 8J</span>
+              </div>
+            </div>
+            <div class="showcase-footer">
+              <span class="font-mono">0 MB descarga · WebGL 2</span>
+              <a href="https://playfragstrike.com/" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">
+                Abrir Pestaña ↗
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. CATÁLOGO DE JUEGOS -->
+    <section id="juegos" class="section">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="section-kicker font-mono">Catálogo del Estudio</span>
+            <h2>Nuestros Juegos</h2>
+          </div>
+          <p class="section-lead">
+            Cada juego vive en su propio entorno aislado para cargar en segundos desde cualquier navegador moderno.
+          </p>
+        </div>
+
+        <div class="games-grid">
+          <!-- Card 1: FragStrike (LIVE) -->
+          <article class="game-card featured">
+            <div class="game-thumb fragstrike-bg">
+              <span class="status-badge status-live font-mono">● Live</span>
+              <div class="game-thumb-art">
+                <span class="code-title grad-text">FRAGSTRIKE</span>
+                <span class="code-sub font-mono">MULTIPLAYER ARENA SHOOTER</span>
+              </div>
+            </div>
+            <div class="game-body">
+              <div class="game-meta font-mono">SHOOTER • MULTIPLAYER • PC &amp; MOBILE</div>
+              <h3>FragStrike</h3>
+              <p>
+                Combates frenéticos en arenas romanas con 6 modos de juego, economía por rondas, bots inteligentes y salas privadas con código de 4 letras.
+              </p>
+              <div class="game-actions">
+                <span class="domain-chip font-mono">playfragstrike.com</span>
+                <a href="https://playfragstrike.com/" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">
+                  Jugar ↗
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Card 2: Próximo Proyecto 02 -->
+          <article class="game-card">
+            <div class="game-thumb">
+              <span class="status-badge status-beta font-mono">En Prototipo</span>
+              <div class="game-thumb-art">
+                <span class="code-title" style="color: #F3F4F6;">PROYECTO #02</span>
+                <span class="code-sub font-mono">ARCADE RACING / MULTIPLAYER</span>
+              </div>
+            </div>
+            <div class="game-body">
+              <div class="game-meta font-mono">ARCADE • CARRERAS • PRÓXIMAMENTE</div>
+              <h3>Circuito 07</h3>
+              <p>
+                Carreras arcade de vista cenital con físicas derrapantes, potenciadores en pista y torneos relámpago entre amigos.
+              </p>
+              <div class="game-actions">
+                <span class="domain-chip font-mono">/games/circuito-07</span>
+                <span class="btn btn-secondary btn-sm" style="opacity: 0.65; cursor: default;">En Desarrollo</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Card 3: Próximo Proyecto 03 -->
+          <article class="game-card">
+            <div class="game-thumb">
+              <span class="status-badge status-dev font-mono">Concepto</span>
+              <div class="game-thumb-art">
+                <span class="code-title" style="color: #F3F4F6;">PROYECTO #03</span>
+                <span class="code-sub font-mono">CO-OP TACTICAL DEFENSE</span>
+              </div>
+            </div>
+            <div class="game-body">
+              <div class="game-meta font-mono">ESTRATEGIA • CO-OP • 2026</div>
+              <h3>Bastión Pixel</h3>
+              <p>
+                Defiende tu núcleo por oleadas junto a tu escuadra construyendo torretas y gestionando recursos en tiempo real.
+              </p>
+              <div class="game-actions">
+                <span class="domain-chip font-mono">/games/bastion-pixel</span>
+                <span class="btn btn-secondary btn-sm" style="opacity: 0.65; cursor: default;">Próximamente</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. HISTORIA Y FILOSOFÍA -->
+    <section id="estudio" class="section">
+      <div class="container">
+        <div class="story-grid">
+          <div class="story-text">
+            <span class="section-kicker font-mono">Nuestra Historia</span>
+            <h2>Gamers en 2007.<br /><span class="grad-text">Creadores en 2026.</span></h2>
+            <p>
+              Crecimos en la época dorada de los cibercafés, las LAN parties y los portales de juegos web donde bastaba hacer clic para empezar a competir con amigos.
+            </p>
+            <p>
+              En 2026 fundamos <strong>BrowserStudio</strong> con una idea simple: recuperar esa inmediatez usando tecnología web moderna. Sin descargas de 80 GB, sin parches eternos y sin barreras entre PC y celular.
+            </p>
+          </div>
+
+          <div class="timeline-cards">
+            <div class="timeline-card">
+              <span class="timeline-year font-mono">GAMERS · 2007</span>
+              <h3>La chispa competitiva</h3>
+              <p>Horas de partidas en red local y juegos de navegador que nos enseñaron qué hace que una mecánica sea divertida desde el primer segundo.</p>
+            </div>
+            <div class="timeline-card highlight">
+              <span class="timeline-year font-mono" style="color: #06B6D4;">PRODUCERS · 2026</span>
+              <h3>Nace BrowserStudio</h3>
+              <p>Un equipo independiente construyendo experiencias multijugador ligeras, rápidas y accesibles desde cualquier pestaña.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Tech Pillars -->
+        <div id="arquitectura" class="pillars-grid">
+          <div class="pillar-card">
+            <div class="pillar-icon font-mono">01</div>
+            <h4>Cero Fricción</h4>
+            <p>Entras al enlace, eliges tu nombre y ya estás jugando. Sin registros obligatorios ni instalaciones previas.</p>
+          </div>
+          <div class="pillar-card">
+            <div class="pillar-icon font-mono">02</div>
+            <h4>Cross-Play Real</h4>
+            <p>Nuestros títulos están diseñados para que quienes juegan en PC con ratón y teclado compartan sala con jugadores en móvil.</p>
+          </div>
+          <div class="pillar-card">
+            <div class="pillar-icon font-mono">03</div>
+            <h4>Arquitectura Modular</h4>
+            <p>Cada juego se despliega de forma aislada en la nube para garantizar baja latencia, actualizaciones independientes y máxima velocidad.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. COMUNIDAD CTA -->
+    <section class="section">
+      <div class="container">
+        <div class="cta-box">
+          <div>
+            <span class="section-kicker font-mono">Comunidad &amp; Feedback</span>
+            <h2>¿Listo para entrar a la arena?</h2>
+            <p>
+              Prueba FragStrike ahora mismo, arma una sala privada con el código de 4 letras e invita a tu grupo de amigos.
+            </p>
+          </div>
+          <div style="display: flex; gap: 12px; flex-wrap: wrap;">
+            <a href="https://playfragstrike.com/" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
+              Jugar FragStrike ↗
+            </a>
+            <a href="https://github.com/wlwzrd/browser_studio" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
+              GitHub del Estudio
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- 6. FOOTER -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <a href="#" class="footer-brand" aria-label="BrowserStudio">
+        <img src="assets/browserstudio-wordmark.svg" alt="BrowserStudio Est. 2026" />
+      </a>
+      <div class="footer-links">
+        <a href="#juegos">Juegos</a>
+        <a href="https://playfragstrike.com/" target="_blank" rel="noopener noreferrer">FragStrike</a>
+        <a href="#estudio">El Estudio</a>
+        <a href="https://github.com/wlwzrd/browser_studio" target="_blank" rel="noopener noreferrer">GitHub</a>
+      </div>
+      <div class="footer-copy">
+        <span>© 2026 BrowserStudio. Todos los derechos reservados.</span>
+        <span class="font-mono">GAMERS. 2007 — PRODUCERS. 2026</span>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>
