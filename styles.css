@@ -141,6 +141,7 @@ body {
 .hero {
   padding: 64px 0 88px;
   position: relative;
+  overflow-x: clip;
 }
 
 .hero-glow {
@@ -520,9 +521,14 @@ body {
   font-size: 1rem;
 }
 
-.story-subheading {
-  font-size: 1.25rem;
-  margin: 28px 0 12px;
+.story-era + .story-era {
+  margin-top: 32px;
+  padding-top: 32px;
+  border-top: 1px solid var(--border-subtle);
+}
+
+.story-era h2 {
+  margin-bottom: 14px;
 }
 
 .timeline-cards {
