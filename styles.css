@@ -141,6 +141,7 @@ body {
 .hero {
   padding: 64px 0 88px;
   position: relative;
+  overflow-x: clip;
 }
 
 .hero-glow {
