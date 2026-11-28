@@ -522,13 +522,26 @@ body {
 }
 
 .story-era + .story-era {
-  margin-top: 32px;
-  padding-top: 32px;
+  margin-top: 24px;
   border-top: 1px solid var(--border-subtle);
 }
 
-.story-era h2 {
-  margin-bottom: 14px;
+.section .story-era h2 {
+  font-size: 1.65rem;
+  line-height: 1.2;
+  margin-bottom: 10px;
+}
+
+.section .story-era + .story-era h2 {
+  margin-top: 24px;
+}
+
+.story-era p {
+  margin-bottom: 12px;
+}
+
+.story-era p:last-child {
+  margin-bottom: 0;
 }
 
 .timeline-cards {
@@ -701,5 +714,15 @@ body {
   }
   .feature-pills {
     grid-template-columns: 1fr;
+  }
+  .footer-copy {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 8px;
+  }
+  .footer-copy .font-mono {
+    font-size: 0.7rem;
+    letter-spacing: 0.02em;
+    overflow-wrap: anywhere;
   }
 }
